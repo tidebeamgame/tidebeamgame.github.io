@@ -3,23 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tidebeam</title>
+<title>Tidebeam: Lighthouse Night</title>
+<meta name="description" content="Turn the beam, melt what rises from the deep. A lighthouse defense game for one finger.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tidebeam: Lighthouse Night">
+<meta property="og:description" content="Turn the beam, melt what rises from the deep. A lighthouse defense game for one finger.">
+<meta property="og:image" content="https://tidebeamgame.github.io/tidebeam.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <style>
-  :root { color-scheme: light dark; }
-  body {
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem;
-  }
-  h1 { font-size: 1.6rem; line-height: 1.25; }
-  h2 { font-size: 1.1rem; margin-top: 2rem; }
-  nav a { margin-right: 1rem; }
-  section + section { border-top: 1px solid rgba(127, 127, 127, 0.4); margin-top: 3rem; }
+  :root { color-scheme: dark; }
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; background: #0c1626; color: #e8eef6; }
+  .wide { display: block; width: 100%; max-width: 64rem; height: auto; margin: 0 auto; }
+  main { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem 3rem; }
+  p { max-width: 40rem; }
+  h1 { font: 700 2rem/1.2 Georgia, "Times New Roman", serif; margin: 1rem 0 0; color: #fff3d6; }
+  h1 span { white-space: nowrap; }
+  .under { margin: 0.25rem 0 1.25rem; color: #ffd98a; }
+  .strip { display: flex; gap: 0.75rem; overflow-x: auto; padding: 0.5rem 0 1rem; }
+  .strip img { flex: none; width: 13rem; height: auto; border-radius: 1rem; }
+  a { color: #ffd98a; }
+  nav { padding-top: 0.5rem; }
+  nav a { display: inline-block; padding: 0.5rem 1.25rem 0.5rem 0; }
+  section + section { border-top: 1px solid rgba(232, 238, 246, 0.25); margin-top: 1.5rem; }
 </style>
 </head>
 <body>
-<nav><a href="privacy.html" lang="en">Privacy</a><a href="destek.html#en" lang="en">Support</a><a href="gizlilik.html" lang="tr">Gizlilik</a><a href="destek.html" lang="tr">Destek</a></nav>
-<h1>Tidebeam</h1>
-<p>One-finger lighthouse defense.</p>
-<p lang="tr">Türkçede adı Fener Nöbeti.</p>
+<img class="wide" src="tidebeam.jpg" width="1024" height="500" alt="A lighthouse keeper swings the lamp and lights up a stingray and a crab at sea.">
+<main>
+<section id="en">
+<nav><a href="privacy.html">Privacy</a><a href="destek.html#en">Support</a><a href="#tr" lang="tr">Türkçe</a></nav>
+<h1>Tidebeam: <span>Lighthouse Night</span></h1>
+<p class="under">One finger against the sea</p>
+<p>Night falls over the sea and something rises from the deep. The lighthouse is yours. Its light is your main weapon.</p>
+<p>You play with one finger. Drag to turn the light. Narrow the beam to cut through armor, widen it to sweep up a crowd. Creatures that stay in the light melt away. Hold out until dawn.</p>
+<p>Coming soon to iPhone and Android.</p>
+<div class="strip" tabindex="0" role="group" aria-label="Pictures from the game">
+<img src="en-1.jpg" width="440" height="957" alt="A swarm of needlefish melts at the edge of a wide beam.">
+<img src="en-2.jpg" width="440" height="957" alt="The light changes color as it grows stronger.">
+<img src="en-3.jpg" width="440" height="957" alt="A sea giant rises in front of the lighthouse.">
+<img src="en-4.jpg" width="440" height="957" alt="A narrow beam cuts through the shell of an armored crab.">
+</div>
+</section>
+<section id="tr" lang="tr">
+<nav><a href="gizlilik.html">Gizlilik</a><a href="destek.html">Destek</a><a href="#en" lang="en">English</a></nav>
+<h1>Tidebeam: <span>Fener Nöbeti</span></h1>
+<p class="under">Denize karşı tek parmak</p>
+<p>Gece denize iniyor ve derinlerden bir şey yükseliyor. Fener senin. Asıl silahın onun ışığı.</p>
+<p>Tek parmakla oynarsın. Parmağını sürükleyip ışığı çevirirsin. Huzmeyi daraltınca zırhı delersin, genişletince kalabalığı süpürürsün. Işıkta kalan yaratıklar erir. Şafağa kadar dayan.</p>
+<p>Yakında iPhone ve Android'de.</p>
+<div class="strip" tabindex="0" role="group" aria-label="Oyundan kareler">
+<img src="tr-1.jpg" width="440" height="957" loading="lazy" alt="İğne sürüsü geniş huzmenin kenarında eriyor.">
+<img src="tr-2.jpg" width="440" height="957" loading="lazy" alt="Işık güçlendikçe renk değiştiriyor.">
+<img src="tr-3.jpg" width="440" height="957" loading="lazy" alt="Fenerin önünde bir deniz devi yükseliyor.">
+<img src="tr-4.jpg" width="440" height="957" loading="lazy" alt="Daralan huzme zırhlı yengecin kabuğunu deliyor.">
+</div>
+</section>
+</main>
 </body>
 </html>
